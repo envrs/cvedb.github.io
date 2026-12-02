@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "google_android",
-    "total_cves": 336,
-    "total_cves_scored": 336,
+    "total_cves": 359,
+    "total_cves_scored": 359,
     "organizationName": "Android (associated with Google Inc. or Open Handset Alliance)",
     "scope": "Android issues, as well as vulnerabilities in third-party software discovered by Android that are not in another CNA’s scope.",
     "advisories": [
@@ -40,19 +40,19 @@
   "percentile": 1.6,
   "cna_scoring": [
     {
-      "total_cves": 336,
-      "total_cves_scored": 336,
-      "recent_cves_count": 336,
-      "overall_average_score": 50.76,
+      "total_cves": 359,
+      "total_cves_scored": 359,
+      "recent_cves_count": 359,
+      "overall_average_score": 50.63,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 0.04,
+      "average_root_cause_analysis": 0.0,
       "average_software_identification": 0.0,
-      "average_severity_context": 0.71,
+      "average_severity_context": 0.63,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 0.3,
+      "percent_root_cause_analysis": 0.0,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 4.76,
+      "percent_severity_and_impact": 4.18,
       "percent_patchinfo": 0.0,
       "trend_direction": "steady",
       "trend_description": "No significant change",
@@ -60,19 +60,6 @@
     }
   ],
   "recent_cves": [
-    {
-      "cveId": "CVE-2025-32348",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
     {
       "cveId": "CVE-2025-22436",
       "assigningCna": "google_android",
@@ -87,74 +74,9 @@
       }
     },
     {
-      "cveId": "CVE-2025-22424",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-22426",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2025-26433",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-26418",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48648",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48649",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -181,58 +103,6 @@
       "cveId": "CVE-2025-48640",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48652",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48595",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48616",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-48570",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -399,6 +269,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-45530",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-49903",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -555,6 +438,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-49936",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-49887",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
@@ -584,6 +480,19 @@
       "cveId": "CVE-2026-49882",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-49928",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -646,6 +555,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-49886",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-49934",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -698,6 +620,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-49929",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-49883",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
@@ -727,6 +662,45 @@
       "cveId": "CVE-2026-49918",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58948",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58931",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58992",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -789,9 +763,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-58833",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58915",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58832",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -841,9 +841,74 @@
       }
     },
     {
+      "cveId": "CVE-2026-58996",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58858",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58991",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58979",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58843",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58891",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -867,9 +932,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-58932",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58815",
       "assigningCna": "google_android",
       "datePublished": "2026-10-05",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58855",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -948,6 +1039,32 @@
       "cveId": "CVE-2026-58873",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58982",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58967",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1257,9 +1374,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-58840",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58974",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58862",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1296,6 +1439,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-58864",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58822",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
@@ -1322,6 +1478,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-58987",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58963",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -1338,6 +1507,19 @@
       "cveId": "CVE-2026-58875",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58816",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1387,6 +1569,32 @@
       }
     },
     {
+      "cveId": "CVE-2026-58981",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58983",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58883",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -1403,6 +1611,19 @@
       "cveId": "CVE-2026-58834",
       "assigningCna": "google_android",
       "datePublished": "2026-10-05",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58850",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1442,6 +1663,19 @@
       "cveId": "CVE-2026-58943",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58830",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1494,6 +1728,32 @@
       "cveId": "CVE-2026-58827",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58861",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58890",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1569,6 +1829,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-58831",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58997",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -1611,6 +1884,19 @@
       "cveId": "CVE-2026-58962",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58999",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1686,6 +1972,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-58980",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58990",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -1741,6 +2040,19 @@
       "cveId": "CVE-2026-58871",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58818",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1842,9 +2154,87 @@
       }
     },
     {
+      "cveId": "CVE-2026-58842",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58897",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58989",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58863",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58947",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58887",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58940",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1868,9 +2258,74 @@
       }
     },
     {
+      "cveId": "CVE-2026-58896",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58950",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58952",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58957",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58819",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58849",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1907,6 +2362,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-58939",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58814",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -1923,6 +2391,19 @@
       "cveId": "CVE-2026-58885",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58851",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1972,9 +2453,48 @@
       }
     },
     {
+      "cveId": "CVE-2026-58888",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58852",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-58925",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-58889",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2027,6 +2547,19 @@
       "cveId": "CVE-2026-55270",
       "assigningCna": "google_android",
       "datePublished": "2026-10-05",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-55293",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2102,6 +2635,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-55291",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-55289",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -2167,9 +2713,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-55259",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-55271",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-55295",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2245,6 +2817,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-55267",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-55269",
       "assigningCna": "google_android",
       "datePublished": "2026-10-05",
@@ -2310,9 +2895,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-55296",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-28627",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-28598",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2427,9 +3038,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28639",
+      "cveId": "CVE-2026-28610",
       "assigningCna": "google_android",
-      "datePublished": "2026-09-08",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2440,9 +3051,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28578",
+      "cveId": "CVE-2026-28639",
       "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
+      "datePublished": "2026-09-08",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2570,9 +3181,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28664",
+      "cveId": "CVE-2026-28661",
       "assigningCna": "google_android",
-      "datePublished": "2026-09-08",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2583,9 +3194,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28577",
+      "cveId": "CVE-2026-28664",
       "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
+      "datePublished": "2026-09-08",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2713,6 +3324,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-28637",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-28645",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -2768,6 +3392,19 @@
       "cveId": "CVE-2026-28596",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-28629",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2885,6 +3522,19 @@
       "cveId": "CVE-2026-28590",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-28670",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3038,9 +3688,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28580",
+      "cveId": "CVE-2026-28628",
       "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3067,6 +3717,19 @@
       "cveId": "CVE-2026-28572",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-28646",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3155,19 +3818,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-28586",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-28602",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
@@ -3184,6 +3834,19 @@
       "cveId": "CVE-2026-28614",
       "assigningCna": "google_android",
       "datePublished": "2026-09-08",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-28592",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3246,9 +3909,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-28581",
+      "cveId": "CVE-2026-28601",
       "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3298,61 +3961,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-0096",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0076",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0053",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0055",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0048",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3371,19 +3982,6 @@
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 0,
         "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0061",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
         "softwareIdentification": 0,
         "patchinfo": 0
       }
@@ -3428,201 +4026,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-0041",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0060",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0070",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0040",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0099",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0036",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0078",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0046",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0077",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0009",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0069",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0050",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0045",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0072",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0091",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0092",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
@@ -3631,45 +4034,6 @@
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 0,
         "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0016",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0080",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0088",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
         "softwareIdentification": 0,
         "patchinfo": 0
       }
@@ -3688,58 +4052,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-0089",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0097",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0087",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0095",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0082",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
@@ -3753,113 +4065,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-0059",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0100",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0057",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0039",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0074",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0093",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0044",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0085",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0079",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3896,113 +4104,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-0042",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0019",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0098",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0051",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0052",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0086",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0094",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0067",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0043",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4026,32 +4130,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-0018",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-0075",
-      "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-0068",
       "assigningCna": "google_android",
       "datePublished": "2026-06-17",
@@ -4065,9 +4143,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-0056",
+      "cveId": "CVE-2026-59009",
       "assigningCna": "google_android",
-      "datePublished": "2026-06-01",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59026",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4117,9 +4208,48 @@
       }
     },
     {
+      "cveId": "CVE-2026-59030",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59047",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59033",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59060",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4208,6 +4338,32 @@
       }
     },
     {
+      "cveId": "CVE-2026-59041",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59039",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59044",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -4234,6 +4390,45 @@
       }
     },
     {
+      "cveId": "CVE-2026-59035",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59019",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59037",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59042",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -4250,6 +4445,19 @@
       "cveId": "CVE-2026-59011",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59029",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4312,6 +4520,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-59024",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59015",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
@@ -4351,9 +4572,48 @@
       }
     },
     {
+      "cveId": "CVE-2026-59036",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59045",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59018",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59027",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4403,9 +4663,48 @@
       }
     },
     {
+      "cveId": "CVE-2026-59025",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59038",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-59020",
       "assigningCna": "google_android",
       "datePublished": "2026-11-02",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59040",
+      "assigningCna": "google_android",
+      "datePublished": "2026-12-01",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
