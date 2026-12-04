@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "OpenText",
-    "total_cves": 21,
-    "total_cves_scored": 21,
+    "total_cves": 22,
+    "total_cves_scored": 22,
     "organizationName": "OpenText (formerly Micro Focus)",
     "scope": "All OpenText products (including Carbonite, Zix, Micro Focus, others).",
     "advisories": [
@@ -33,25 +33,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 84,
-  "active_cna_count": 379,
-  "percentile": 78.1,
+  "rank": 83,
+  "active_cna_count": 380,
+  "percentile": 78.4,
   "cna_scoring": [
     {
-      "total_cves": 21,
-      "total_cves_scored": 21,
-      "recent_cves_count": 21,
-      "overall_average_score": 80.95,
+      "total_cves": 22,
+      "total_cves_scored": 22,
+      "recent_cves_count": 22,
+      "overall_average_score": 80.91,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 0.95,
+      "average_patchinfo": 0.91,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 9.52,
+      "percent_patchinfo": 9.09,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -231,6 +231,19 @@
       "cveId": "CVE-2026-1339",
       "assigningCna": "OpenText",
       "datePublished": "2026-11-05",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-125924",
+      "assigningCna": "OpenText",
+      "datePublished": "2026-12-03",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
