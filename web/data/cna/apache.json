@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "apache",
-    "total_cves": 1461,
-    "total_cves_scored": 1461,
+    "total_cves": 1462,
+    "total_cves_scored": 1462,
     "organizationName": "Apache Software Foundation",
     "scope": "All Apache Software Foundation issues only.",
     "advisories": [
@@ -35,24 +35,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 340,
-  "active_cna_count": 380,
-  "percentile": 10.8,
+  "active_cna_count": 379,
+  "percentile": 10.6,
   "cna_scoring": [
     {
-      "total_cves": 1461,
-      "total_cves_scored": 1461,
-      "recent_cves_count": 1461,
-      "overall_average_score": 71.15,
+      "total_cves": 1462,
+      "total_cves_scored": 1462,
+      "recent_cves_count": 1462,
+      "overall_average_score": 71.14,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 14.41,
+      "average_root_cause_analysis": 14.42,
       "average_software_identification": 0.05,
       "average_severity_context": 4.77,
       "average_patchinfo": 1.91,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 96.1,
       "percent_software_identification": 0.48,
-      "percent_severity_and_impact": 31.83,
-      "percent_patchinfo": 19.1,
+      "percent_severity_and_impact": 31.81,
+      "percent_patchinfo": 19.08,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -18398,6 +18398,19 @@
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-48963",
+      "assigningCna": "apache",
+      "datePublished": "2026-12-05",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
         "softwareIdentification": 0,
         "patchinfo": 0
       }
