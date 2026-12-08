@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "mitre",
-    "total_cves": 1980,
-    "total_cves_scored": 1980,
+    "total_cves": 1981,
+    "total_cves_scored": 1981,
     "organizationName": "MITRE Corporation",
     "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
     "advisories": [
@@ -33,19 +33,19 @@
   "percentile": 2.6,
   "cna_scoring": [
     {
-      "total_cves": 1980,
-      "total_cves_scored": 1980,
-      "recent_cves_count": 1980,
-      "overall_average_score": 58.71,
+      "total_cves": 1981,
+      "total_cves_scored": 1981,
+      "recent_cves_count": 1981,
+      "overall_average_score": 58.73,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 4.02,
       "average_software_identification": 0.0,
-      "average_severity_context": 4.43,
+      "average_severity_context": 4.44,
       "average_patchinfo": 0.27,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 26.77,
+      "percent_root_cause_analysis": 26.8,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 29.55,
+      "percent_severity_and_impact": 29.58,
       "percent_patchinfo": 2.68,
       "trend_direction": "steady",
       "trend_description": "No significant change",
@@ -6024,6 +6024,19 @@
       "cveId": "CVE-2026-145738",
       "assigningCna": "mitre",
       "datePublished": "2026-12-06",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-145737",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-08",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "eclipse",
-    "total_cves": 261,
-    "total_cves_scored": 261,
+    "total_cves": 263,
+    "total_cves_scored": 263,
     "organizationName": "Eclipse Foundation",
     "scope": "All projects hosted by the Eclipse Foundation as listed at <a href='https://www.eclipse.org/projects/' target='_blank'>https://www.eclipse.org/projects/</a> and services provided by the Eclipse Foundation to support open source projects as listed at <a href='https://www.eclipsestatus.io/' target='_blank'>https://www.eclipsestatus.io/</a>.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 319,
+  "rank": 317,
   "active_cna_count": 383,
-  "percentile": 17.0,
+  "percentile": 17.5,
   "cna_scoring": [
     {
-      "total_cves": 261,
-      "total_cves_scored": 261,
-      "recent_cves_count": 261,
-      "overall_average_score": 78.35,
+      "total_cves": 263,
+      "total_cves_scored": 263,
+      "recent_cves_count": 263,
+      "overall_average_score": 78.44,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 13.91,
+      "average_root_cause_analysis": 13.92,
       "average_software_identification": 0.0,
-      "average_severity_context": 14.02,
-      "average_patchinfo": 0.42,
+      "average_severity_context": 14.03,
+      "average_patchinfo": 0.49,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 92.72,
+      "percent_root_cause_analysis": 92.78,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 93.49,
-      "percent_patchinfo": 4.21,
+      "percent_severity_and_impact": 93.54,
+      "percent_patchinfo": 4.94,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -1487,6 +1487,32 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-146573",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-146456",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-08",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
