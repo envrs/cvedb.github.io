@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "microsoft",
-    "total_cves": 4925,
-    "total_cves_scored": 4925,
+    "total_cves": 4926,
+    "total_cves_scored": 4926,
     "organizationName": "Microsoft Corporation",
     "scope": "Microsoft issues only, excluding end-of-life (EOL) as listed in the <a href='https://learn.microsoft.com/en-US/lifecycle/' target='_blank'>Microsoft Lifecycle Policy</a>.",
     "advisories": [
@@ -34,13 +34,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 11,
-  "active_cna_count": 379,
+  "active_cna_count": 383,
   "percentile": 97.4,
   "cna_scoring": [
     {
-      "total_cves": 4925,
-      "total_cves_scored": 4925,
-      "recent_cves_count": 4925,
+      "total_cves": 4926,
+      "total_cves_scored": 4926,
+      "recent_cves_count": 4926,
       "overall_average_score": 90.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -12529,6 +12529,19 @@
       "cveId": "CVE-2026-121665",
       "assigningCna": "microsoft",
       "datePublished": "2026-11-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-145693",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-12-07",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
