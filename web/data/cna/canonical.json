@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "canonical",
-    "total_cves": 97,
-    "total_cves_scored": 97,
+    "total_cves": 98,
+    "total_cves_scored": 98,
     "organizationName": "Canonical Ltd.",
     "scope": "All Canonical issues (including Ubuntu Linux) only.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 73,
-  "active_cna_count": 387,
-  "percentile": 81.4,
+  "rank": 72,
+  "active_cna_count": 388,
+  "percentile": 81.7,
   "cna_scoring": [
     {
-      "total_cves": 97,
-      "total_cves_scored": 97,
-      "recent_cves_count": 97,
-      "overall_average_score": 82.22,
+      "total_cves": 98,
+      "total_cves_scored": 98,
+      "recent_cves_count": 98,
+      "overall_average_score": 82.3,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.85,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 2.37,
+      "average_patchinfo": 2.45,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 98.97,
+      "percent_root_cause_analysis": 98.98,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 23.71,
+      "percent_patchinfo": 24.49,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -772,6 +772,19 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-122155",
+      "assigningCna": "canonical",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {

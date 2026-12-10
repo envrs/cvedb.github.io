@@ -43,24 +43,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 71,
-  "active_cna_count": 387,
-  "percentile": 81.9,
+  "active_cna_count": 388,
+  "percentile": 82.0,
   "cna_scoring": [
     {
       "total_cves": 201,
       "total_cves_scored": 201,
       "recent_cves_count": 201,
-      "overall_average_score": 82.36,
+      "overall_average_score": 82.31,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.48,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 2.89,
+      "average_patchinfo": 2.84,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 96.52,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 28.86,
+      "percent_patchinfo": 28.36,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -627,6 +627,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-10728",
+      "assigningCna": "INCIBE",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-10836",
       "assigningCna": "INCIBE",
       "datePublished": "2026-06-17",
@@ -643,19 +656,6 @@
       "cveId": "CVE-2026-10839",
       "assigningCna": "INCIBE",
       "datePublished": "2026-06-17",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-10731",
-      "assigningCna": "INCIBE",
-      "datePublished": "2026-06-09",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
