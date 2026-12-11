@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "microsoft",
-    "total_cves": 6051,
-    "total_cves_scored": 6051,
+    "total_cves": 6053,
+    "total_cves_scored": 6053,
     "organizationName": "Microsoft Corporation",
     "scope": "Microsoft issues only, excluding end-of-life (EOL) as listed in the <a href='https://learn.microsoft.com/en-US/lifecycle/' target='_blank'>Microsoft Lifecycle Policy</a>.",
     "advisories": [
@@ -34,13 +34,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 11,
-  "active_cna_count": 388,
+  "active_cna_count": 389,
   "percentile": 97.4,
   "cna_scoring": [
     {
-      "total_cves": 6051,
-      "total_cves_scored": 6051,
-      "recent_cves_count": 6051,
+      "total_cves": 6053,
+      "total_cves_scored": 6053,
+      "recent_cves_count": 6053,
       "overall_average_score": 90.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -48,7 +48,7 @@
       "average_severity_context": 15.0,
       "average_patchinfo": 10.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.98,
+      "percent_root_cause_analysis": 99.97,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 100.0,
@@ -32172,6 +32172,19 @@
       "cveId": "CVE-2026-105006",
       "assigningCna": "microsoft",
       "datePublished": "2026-10-13",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-105519",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-12-10",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -77152,10 +77165,10 @@
       "cveId": "CVE-2026-118743",
       "assigningCna": "microsoft",
       "datePublished": "2026-12-03",
-      "totalCveScore": 90,
+      "totalCveScore": 75,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
+        "rootCauseAnalysis": 0,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 10
@@ -78257,6 +78270,19 @@
       "cveId": "CVE-2026-48561",
       "assigningCna": "microsoft",
       "datePublished": "2026-07-14",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-139933",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-12-10",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
