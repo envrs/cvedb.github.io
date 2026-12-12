@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "eclipse",
-    "total_cves": 267,
-    "total_cves_scored": 267,
+    "total_cves": 275,
+    "total_cves_scored": 275,
     "organizationName": "Eclipse Foundation",
     "scope": "All projects hosted by the Eclipse Foundation as listed at <a href='https://www.eclipse.org/projects/' target='_blank'>https://www.eclipse.org/projects/</a> and services provided by the Eclipse Foundation to support open source projects as listed at <a href='https://www.eclipsestatus.io/' target='_blank'>https://www.eclipsestatus.io/</a>.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 322,
+  "rank": 319,
   "active_cna_count": 389,
-  "percentile": 17.5,
+  "percentile": 18.3,
   "cna_scoring": [
     {
-      "total_cves": 267,
-      "total_cves_scored": 267,
-      "recent_cves_count": 267,
-      "overall_average_score": 78.54,
+      "total_cves": 275,
+      "total_cves_scored": 275,
+      "recent_cves_count": 275,
+      "overall_average_score": 78.87,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 13.93,
+      "average_root_cause_analysis": 13.96,
       "average_software_identification": 0.0,
-      "average_severity_context": 14.04,
-      "average_patchinfo": 0.56,
+      "average_severity_context": 14.07,
+      "average_patchinfo": 0.84,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 92.88,
+      "percent_root_cause_analysis": 93.09,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 93.63,
-      "percent_patchinfo": 5.62,
+      "percent_severity_and_impact": 93.82,
+      "percent_patchinfo": 8.36,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -320,6 +320,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-12603",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-12611",
       "assigningCna": "eclipse",
       "datePublished": "2026-09-08",
@@ -434,6 +447,71 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-149234",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-149716",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-149717",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-149714",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-149715",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
@@ -733,6 +811,19 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-147461",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
@@ -1532,6 +1623,19 @@
       "cveId": "CVE-2026-146456",
       "assigningCna": "eclipse",
       "datePublished": "2026-12-08",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-146853",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-11",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
