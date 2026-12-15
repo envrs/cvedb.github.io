@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "ABB",
-    "total_cves": 20,
-    "total_cves_scored": 20,
+    "total_cves": 21,
+    "total_cves_scored": 21,
     "organizationName": "Asea Brown Boveri Ltd. (ABB)",
     "scope": "ABB issues only.",
     "advisories": [
@@ -38,9 +38,9 @@
   "percentile": 75.9,
   "cna_scoring": [
     {
-      "total_cves": 20,
-      "total_cves_scored": 20,
-      "recent_cves_count": 20,
+      "total_cves": 21,
+      "total_cves_scored": 21,
+      "recent_cves_count": 21,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -127,6 +127,19 @@
       "cveId": "CVE-2026-12705",
       "assigningCna": "ABB",
       "datePublished": "2026-07-17",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-10049",
+      "assigningCna": "ABB",
+      "datePublished": "2026-12-14",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

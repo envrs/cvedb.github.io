@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "GitLab",
-    "total_cves": 411,
-    "total_cves_scored": 411,
+    "total_cves": 412,
+    "total_cves_scored": 412,
     "organizationName": "GitLab Inc.",
     "scope": "The GitLab application, any project hosted on GitLab.com in a public repository, and any vulnerabilities discovered by GitLab that are not in another CNA’s scope.",
     "advisories": [
@@ -34,23 +34,23 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 47,
+  "rank": 46,
   "active_cna_count": 390,
-  "percentile": 88.2,
+  "percentile": 88.5,
   "cna_scoring": [
     {
-      "total_cves": 411,
-      "total_cves_scored": 411,
-      "recent_cves_count": 411,
-      "overall_average_score": 85.04,
+      "total_cves": 412,
+      "total_cves_scored": 412,
+      "recent_cves_count": 412,
+      "overall_average_score": 85.02,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
-      "average_software_identification": 5.04,
+      "average_software_identification": 5.02,
       "average_severity_context": 15.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
-      "percent_software_identification": 50.36,
+      "percent_software_identification": 50.24,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 0.0,
       "trend_direction": "steady",
@@ -1766,6 +1766,19 @@
       "cveId": "CVE-2026-114489",
       "assigningCna": "GitLab",
       "datePublished": "2026-10-21",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-151688",
+      "assigningCna": "GitLab",
+      "datePublished": "2026-12-14",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

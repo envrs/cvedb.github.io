@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "ENISA",
-    "total_cves": 108,
-    "total_cves_scored": 108,
+    "total_cves": 111,
+    "total_cves_scored": 111,
     "organizationName": "EU Agency for Cybersecurity (ENISA)",
     "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs onboarded by or assigned to the ENISA TL-Root hierarchy, including European, cross-sector, and other participants assigned through CVE Program processes.<br/><br/><strong>CNA-LR Scope:</strong> Vulnerabilities in information technology (IT) products discovered by European Union (EU) Computer Security Incident Response Teams (CSIRTs) or reported to ENISA or to EU CSIRTs for coordinated disclosure, unless covered by another CNA.",
     "advisories": [
@@ -41,31 +41,57 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 92,
+  "rank": 91,
   "active_cna_count": 390,
-  "percentile": 76.7,
+  "percentile": 76.9,
   "cna_scoring": [
     {
-      "total_cves": 108,
-      "total_cves_scored": 108,
-      "recent_cves_count": 108,
-      "overall_average_score": 80.19,
+      "total_cves": 111,
+      "total_cves_scored": 111,
+      "recent_cves_count": 111,
+      "overall_average_score": 80.18,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.86,
       "average_software_identification": 0.0,
-      "average_severity_context": 14.58,
-      "average_patchinfo": 0.74,
+      "average_severity_context": 14.59,
+      "average_patchinfo": 0.72,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.07,
+      "percent_root_cause_analysis": 99.1,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 97.22,
-      "percent_patchinfo": 7.41,
+      "percent_severity_and_impact": 97.3,
+      "percent_patchinfo": 7.21,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-149355",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-149352",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-112171",
       "assigningCna": "ENISA",
@@ -876,6 +902,19 @@
       "cveId": "CVE-2026-141196",
       "assigningCna": "ENISA",
       "datePublished": "2026-12-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-141189",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-15",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
