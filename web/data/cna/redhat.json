@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "redhat",
-    "total_cves": 1499,
-    "total_cves_scored": 1499,
+    "total_cves": 1514,
+    "total_cves_scored": 1514,
     "organizationName": "Red Hat, Inc.",
     "scope": "<strong>Root Scope:</strong> The Red Hat Root’s scope includes the open source community. Any open source organizations that prefer Red Hat as their Root; organizations are free to choose another Root if it suits them better.<br/><strong>CNA-LR Scope:</strong> Vulnerabilities in software developed by a CNA within the Red Hat Root hierarchy.<br/><strong>CNA Scope:</strong> Vulnerabilities in open source projects affecting Red Hat software that are not covered by a more specific CNA. CVEs can be assigned to vulnerabilities affecting end-of-life or unsupported Red Hat software.",
     "advisories": [
@@ -42,25 +42,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 30,
-  "active_cna_count": 391,
-  "percentile": 92.6,
+  "rank": 31,
+  "active_cna_count": 392,
+  "percentile": 92.3,
   "cna_scoring": [
     {
-      "total_cves": 1499,
-      "total_cves_scored": 1499,
-      "recent_cves_count": 1499,
+      "total_cves": 1514,
+      "total_cves_scored": 1514,
+      "recent_cves_count": 1514,
       "overall_average_score": 89.4,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.86,
       "average_software_identification": 9.65,
-      "average_severity_context": 14.8,
+      "average_severity_context": 14.79,
       "average_patchinfo": 0.09,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.07,
-      "percent_software_identification": 96.46,
-      "percent_severity_and_impact": 98.67,
-      "percent_patchinfo": 0.93,
+      "percent_root_cause_analysis": 99.08,
+      "percent_software_identification": 96.5,
+      "percent_severity_and_impact": 98.61,
+      "percent_patchinfo": 0.92,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -1368,6 +1368,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-63323",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-63623",
       "assigningCna": "redhat",
       "datePublished": "2026-08-10",
@@ -2148,6 +2161,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-153515",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-10609",
       "assigningCna": "redhat",
       "datePublished": "2026-06-23",
@@ -2720,6 +2746,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-149590",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-149759",
       "assigningCna": "redhat",
       "datePublished": "2026-12-11",
@@ -2905,6 +2944,19 @@
       "cveId": "CVE-2026-15562",
       "assigningCna": "redhat",
       "datePublished": "2026-08-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-15264",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -4569,6 +4621,19 @@
       "cveId": "CVE-2026-151407",
       "assigningCna": "redhat",
       "datePublished": "2026-12-14",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-151698",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -12873,6 +12938,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-137554",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-79678",
       "assigningCna": "redhat",
       "datePublished": "2026-09-07",
@@ -13250,6 +13328,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-152685",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-152749",
       "assigningCna": "redhat",
       "datePublished": "2026-12-15",
@@ -13289,6 +13380,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-152659",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-152151",
       "assigningCna": "redhat",
       "datePublished": "2026-12-15",
@@ -13318,6 +13422,19 @@
       "cveId": "CVE-2026-152131",
       "assigningCna": "redhat",
       "datePublished": "2026-12-15",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-152660",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -14579,6 +14696,19 @@
       "cveId": "CVE-2026-17113",
       "assigningCna": "redhat",
       "datePublished": "2026-08-24",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-17588",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -15928,6 +16058,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-61475",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-61405",
       "assigningCna": "redhat",
       "datePublished": "2026-12-15",
@@ -16968,6 +17111,45 @@
       }
     },
     {
+      "cveId": "CVE-2026-154124",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 75,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-154031",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-154130",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-5761",
       "assigningCna": "redhat",
       "datePublished": "2026-12-14",
@@ -17283,6 +17465,19 @@
       "cveId": "CVE-2026-41440",
       "assigningCna": "redhat",
       "datePublished": "2026-12-12",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-142016",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-16",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
