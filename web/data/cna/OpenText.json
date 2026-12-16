@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "OpenText",
-    "total_cves": 25,
-    "total_cves_scored": 25,
+    "total_cves": 26,
+    "total_cves_scored": 26,
     "organizationName": "OpenText (formerly Micro Focus)",
     "scope": "All OpenText products (including Carbonite, Zix, Micro Focus, others).",
     "advisories": [
@@ -34,24 +34,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 89,
-  "active_cna_count": 390,
-  "percentile": 77.4,
+  "active_cna_count": 391,
+  "percentile": 77.5,
   "cna_scoring": [
     {
-      "total_cves": 25,
-      "total_cves_scored": 25,
-      "recent_cves_count": 25,
-      "overall_average_score": 80.2,
+      "total_cves": 26,
+      "total_cves_scored": 26,
+      "recent_cves_count": 26,
+      "overall_average_score": 80.19,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 14.4,
+      "average_root_cause_analysis": 14.42,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 0.8,
+      "average_patchinfo": 0.77,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 96.0,
+      "percent_root_cause_analysis": 96.15,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 8.0,
+      "percent_patchinfo": 7.69,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -322,6 +322,19 @@
       "cveId": "CVE-2026-18159",
       "assigningCna": "OpenText",
       "datePublished": "2026-11-05",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-115818",
+      "assigningCna": "OpenText",
+      "datePublished": "2026-12-15",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
