@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "SEC-VLab",
-    "total_cves": 11,
-    "total_cves_scored": 11,
+    "total_cves": 10,
+    "total_cves_scored": 10,
     "organizationName": "SEC Consult Vulnerability Lab",
     "scope": "All vulnerabilities discovered in third-party hardware/software by SEC Consult Vulnerability Lab (part of SEC Consult, an Eviden business), which are not in another CNA’s scope.",
     "advisories": [
@@ -34,24 +34,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 66,
-  "active_cna_count": 392,
+  "active_cna_count": 391,
   "percentile": 83.4,
   "cna_scoring": [
     {
-      "total_cves": 11,
-      "total_cves_scored": 11,
-      "recent_cves_count": 11,
-      "overall_average_score": 82.73,
+      "total_cves": 10,
+      "total_cves_scored": 10,
+      "recent_cves_count": 10,
+      "overall_average_score": 83.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 2.73,
+      "average_patchinfo": 3.0,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 27.27,
+      "percent_patchinfo": 30.0,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -72,9 +72,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-12225",
+      "cveId": "CVE-2026-96426",
       "assigningCna": "SEC-VLab",
-      "datePublished": "2026-06-16",
+      "datePublished": "2026-12-03",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-96427",
+      "assigningCna": "SEC-VLab",
+      "datePublished": "2026-12-03",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -86,6 +99,32 @@
     },
     {
       "cveId": "CVE-2026-4951",
+      "assigningCna": "SEC-VLab",
+      "datePublished": "2026-10-23",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-4638",
+      "assigningCna": "SEC-VLab",
+      "datePublished": "2026-09-24",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-4952",
       "assigningCna": "SEC-VLab",
       "datePublished": "2026-10-23",
       "totalCveScore": 80,
@@ -124,59 +163,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-4952",
-      "assigningCna": "SEC-VLab",
-      "datePublished": "2026-10-23",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-4638",
-      "assigningCna": "SEC-VLab",
-      "datePublished": "2026-09-24",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-96426",
-      "assigningCna": "SEC-VLab",
-      "datePublished": "2026-12-03",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-96427",
-      "assigningCna": "SEC-VLab",
-      "datePublished": "2026-12-03",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11858",
+      "cveId": "CVE-2026-11857",
       "assigningCna": "SEC-VLab",
       "datePublished": "2026-06-17",
       "totalCveScore": 80,
@@ -189,7 +176,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-11857",
+      "cveId": "CVE-2026-11858",
       "assigningCna": "SEC-VLab",
       "datePublished": "2026-06-17",
       "totalCveScore": 80,

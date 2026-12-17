@@ -33,9 +33,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 325,
-  "active_cna_count": 392,
-  "percentile": 17.3,
+  "rank": 324,
+  "active_cna_count": 391,
+  "percentile": 17.4,
   "cna_scoring": [
     {
       "total_cves": 7,
@@ -59,6 +59,19 @@
   ],
   "recent_cves": [
     {
+      "cveId": "CVE-2026-82964",
+      "assigningCna": "GEN",
+      "datePublished": "2026-09-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-12410",
       "assigningCna": "GEN",
       "datePublished": "2026-08-05",
@@ -80,19 +93,6 @@
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-82964",
-      "assigningCna": "GEN",
-      "datePublished": "2026-09-16",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 10
       }
@@ -124,7 +124,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-80303",
+      "cveId": "CVE-2026-80302",
       "assigningCna": "GEN",
       "datePublished": "2026-11-06",
       "totalCveScore": 75,
@@ -137,7 +137,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-80302",
+      "cveId": "CVE-2026-80303",
       "assigningCna": "GEN",
       "datePublished": "2026-11-06",
       "totalCveScore": 75,

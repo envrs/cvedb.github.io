@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 341,
-  "active_cna_count": 392,
-  "percentile": 13.3,
+  "active_cna_count": 391,
+  "percentile": 13.0,
   "cna_scoring": [
     {
       "total_cves": 12,
@@ -59,13 +59,13 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-53566",
+      "cveId": "CVE-2026-53563",
       "assigningCna": "Citrix",
-      "datePublished": "2026-07-14",
-      "totalCveScore": 80,
+      "datePublished": "2026-10-13",
+      "totalCveScore": 65,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
+        "rootCauseAnalysis": 0,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
@@ -85,13 +85,13 @@
       }
     },
     {
-      "cveId": "CVE-2026-53563",
+      "cveId": "CVE-2026-53565",
       "assigningCna": "Citrix",
-      "datePublished": "2026-10-13",
-      "totalCveScore": 65,
+      "datePublished": "2026-07-14",
+      "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
+        "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
@@ -111,7 +111,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-53565",
+      "cveId": "CVE-2026-53566",
       "assigningCna": "Citrix",
       "datePublished": "2026-07-14",
       "totalCveScore": 80,
@@ -163,32 +163,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-78547",
-      "assigningCna": "Citrix",
-      "datePublished": "2026-09-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-78546",
-      "assigningCna": "Citrix",
-      "datePublished": "2026-09-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-146640",
       "assigningCna": "Citrix",
       "datePublished": "2026-12-10",
@@ -209,6 +183,32 @@
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-78546",
+      "assigningCna": "Citrix",
+      "datePublished": "2026-09-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-78547",
+      "assigningCna": "Citrix",
+      "datePublished": "2026-09-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
