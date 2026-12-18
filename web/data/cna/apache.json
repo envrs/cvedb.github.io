@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "apache",
-    "total_cves": 1651,
-    "total_cves_scored": 1651,
+    "total_cves": 1652,
+    "total_cves_scored": 1652,
     "organizationName": "Apache Software Foundation",
     "scope": "All Apache Software Foundation issues only.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 356,
+  "rank": 355,
   "active_cna_count": 394,
-  "percentile": 9.9,
+  "percentile": 10.2,
   "cna_scoring": [
     {
-      "total_cves": 1651,
-      "total_cves_scored": 1651,
-      "recent_cves_count": 1651,
-      "overall_average_score": 71.27,
+      "total_cves": 1652,
+      "total_cves_scored": 1652,
+      "recent_cves_count": 1652,
+      "overall_average_score": 71.28,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.46,
       "average_software_identification": 0.04,
-      "average_severity_context": 4.76,
-      "average_patchinfo": 2.0,
+      "average_severity_context": 4.77,
+      "average_patchinfo": 2.01,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 96.43,
       "percent_software_identification": 0.42,
-      "percent_severity_and_impact": 31.74,
-      "percent_patchinfo": 20.05,
+      "percent_severity_and_impact": 31.78,
+      "percent_patchinfo": 20.1,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -16469,6 +16469,19 @@
       "cveId": "CVE-2026-121149",
       "assigningCna": "apache",
       "datePublished": "2026-12-03",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-148715",
+      "assigningCna": "apache",
+      "datePublished": "2026-12-18",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
