@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "cisa-cg",
-    "total_cves": 166,
-    "total_cves_scored": 166,
+    "total_cves": 169,
+    "total_cves_scored": 169,
     "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) U.S. Civilian Government",
     "scope": "Vulnerabilities that are (1) reported to or observed by CISA, (2) affect critical infrastructure or U.S. civilian government, and (3) are not covered by another CNA’s scope.",
     "advisories": [
@@ -33,20 +33,20 @@
   "percentile": 76.1,
   "cna_scoring": [
     {
-      "total_cves": 166,
-      "total_cves_scored": 166,
-      "recent_cves_count": 166,
+      "total_cves": 169,
+      "total_cves_scored": 169,
+      "recent_cves_count": 169,
       "overall_average_score": 80.09,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
-      "average_severity_context": 14.19,
-      "average_patchinfo": 0.9,
+      "average_severity_context": 14.2,
+      "average_patchinfo": 0.89,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 94.58,
-      "percent_patchinfo": 9.04,
+      "percent_severity_and_impact": 94.67,
+      "percent_patchinfo": 8.88,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -374,6 +374,45 @@
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-155261",
+      "assigningCna": "cisa-cg",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-155266",
+      "assigningCna": "cisa-cg",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-155762",
+      "assigningCna": "cisa-cg",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
       }

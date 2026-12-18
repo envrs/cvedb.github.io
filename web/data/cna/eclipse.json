@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "eclipse",
-    "total_cves": 316,
-    "total_cves_scored": 316,
+    "total_cves": 317,
+    "total_cves_scored": 317,
     "organizationName": "Eclipse Foundation",
     "scope": "All projects hosted by the Eclipse Foundation as listed at <a href='https://www.eclipse.org/projects/' target='_blank'>https://www.eclipse.org/projects/</a> and services provided by the Eclipse Foundation to support open source projects as listed at <a href='https://www.eclipsestatus.io/' target='_blank'>https://www.eclipsestatus.io/</a>.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 303,
+  "rank": 302,
   "active_cna_count": 394,
-  "percentile": 23.4,
+  "percentile": 23.6,
   "cna_scoring": [
     {
-      "total_cves": 316,
-      "total_cves_scored": 316,
-      "recent_cves_count": 316,
-      "overall_average_score": 79.95,
+      "total_cves": 317,
+      "total_cves_scored": 317,
+      "recent_cves_count": 317,
+      "overall_average_score": 79.98,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.1,
       "average_software_identification": 0.0,
       "average_severity_context": 14.15,
-      "average_patchinfo": 1.71,
+      "average_patchinfo": 1.74,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 93.99,
+      "percent_root_cause_analysis": 94.01,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 94.3,
-      "percent_patchinfo": 17.09,
+      "percent_severity_and_impact": 94.32,
+      "percent_patchinfo": 17.35,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -1981,6 +1981,19 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-149418",
+      "assigningCna": "eclipse",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
