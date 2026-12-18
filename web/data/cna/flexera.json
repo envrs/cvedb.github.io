@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "flexera",
-    "total_cves": 10,
-    "total_cves_scored": 10,
+    "total_cves": 12,
+    "total_cves_scored": 12,
     "organizationName": "Flexera Software LLC",
     "scope": "All Flexera, Revenera, and Snow Software products, and vulnerabilities discovered by Secunia Research that are not in another CNA’s scope.",
     "advisories": [
@@ -36,24 +36,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 89,
-  "active_cna_count": 395,
+  "active_cna_count": 394,
   "percentile": 77.7,
   "cna_scoring": [
     {
-      "total_cves": 10,
-      "total_cves_scored": 10,
-      "recent_cves_count": 10,
-      "overall_average_score": 81.0,
+      "total_cves": 12,
+      "total_cves_scored": 12,
+      "recent_cves_count": 12,
+      "overall_average_score": 80.83,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 1.0,
+      "average_patchinfo": 0.83,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 10.0,
+      "percent_patchinfo": 8.33,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -168,6 +168,32 @@
       "cveId": "CVE-2026-19572",
       "assigningCna": "flexera",
       "datePublished": "2026-10-07",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-137348",
+      "assigningCna": "flexera",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-137347",
+      "assigningCna": "flexera",
+      "datePublished": "2026-12-18",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

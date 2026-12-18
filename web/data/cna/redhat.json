@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "redhat",
-    "total_cves": 1581,
-    "total_cves_scored": 1581,
+    "total_cves": 1579,
+    "total_cves_scored": 1579,
     "organizationName": "Red Hat, Inc.",
     "scope": "<strong>Root Scope:</strong> The Red Hat Root’s scope includes the open source community. Any open source organizations that prefer Red Hat as their Root; organizations are free to choose another Root if it suits them better.<br/><strong>CNA-LR Scope:</strong> Vulnerabilities in software developed by a CNA within the Red Hat Root hierarchy.<br/><strong>CNA Scope:</strong> Vulnerabilities in open source projects affecting Red Hat software that are not covered by a more specific CNA. CVEs can be assigned to vulnerabilities affecting end-of-life or unsupported Red Hat software.",
     "advisories": [
@@ -43,23 +43,23 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 33,
-  "active_cna_count": 395,
+  "active_cna_count": 394,
   "percentile": 91.9,
   "cna_scoring": [
     {
-      "total_cves": 1581,
-      "total_cves_scored": 1581,
-      "recent_cves_count": 1581,
-      "overall_average_score": 89.4,
+      "total_cves": 1579,
+      "total_cves_scored": 1579,
+      "recent_cves_count": 1579,
+      "overall_average_score": 89.39,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.87,
       "average_software_identification": 9.66,
-      "average_severity_context": 14.78,
+      "average_severity_context": 14.77,
       "average_patchinfo": 0.09,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 99.11,
-      "percent_software_identification": 96.65,
-      "percent_severity_and_impact": 98.55,
+      "percent_software_identification": 96.64,
+      "percent_severity_and_impact": 98.48,
       "percent_patchinfo": 0.89,
       "trend_direction": "steady",
       "trend_description": "No significant change",
@@ -16110,6 +16110,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-154656",
+      "assigningCna": "redhat",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 75,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-154198",
       "assigningCna": "redhat",
       "datePublished": "2026-12-16",
@@ -16617,19 +16630,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-12528",
-      "assigningCna": "redhat",
-      "datePublished": "2026-06-17",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12353",
       "assigningCna": "redhat",
       "datePublished": "2026-07-23",
@@ -16750,19 +16750,6 @@
       "cveId": "CVE-2026-12706",
       "assigningCna": "redhat",
       "datePublished": "2026-06-19",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12515",
-      "assigningCna": "redhat",
-      "datePublished": "2026-06-17",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -16997,19 +16984,6 @@
       "cveId": "CVE-2026-12856",
       "assigningCna": "redhat",
       "datePublished": "2026-06-29",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12491",
-      "assigningCna": "redhat",
-      "datePublished": "2026-06-17",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
