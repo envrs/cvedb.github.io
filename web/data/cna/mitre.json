@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "mitre",
-    "total_cves": 1883,
-    "total_cves_scored": 1883,
+    "total_cves": 1884,
+    "total_cves_scored": 1884,
     "organizationName": "MITRE Corporation",
     "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
     "advisories": [
@@ -28,25 +28,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 385,
-  "active_cna_count": 394,
+  "rank": 386,
+  "active_cna_count": 395,
   "percentile": 2.5,
   "cna_scoring": [
     {
-      "total_cves": 1883,
-      "total_cves_scored": 1883,
-      "recent_cves_count": 1883,
-      "overall_average_score": 59.97,
+      "total_cves": 1884,
+      "total_cves_scored": 1884,
+      "recent_cves_count": 1884,
+      "overall_average_score": 59.99,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 4.6,
       "average_software_identification": 0.0,
-      "average_severity_context": 5.03,
-      "average_patchinfo": 0.34,
+      "average_severity_context": 5.04,
+      "average_patchinfo": 0.35,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 30.64,
+      "percent_root_cause_analysis": 30.68,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 33.56,
-      "percent_patchinfo": 3.4,
+      "percent_severity_and_impact": 33.6,
+      "percent_patchinfo": 3.45,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -7214,6 +7214,19 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-155441",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-19",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
