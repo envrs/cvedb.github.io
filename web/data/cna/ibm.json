@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "ibm",
-    "total_cves": 1811,
-    "total_cves_scored": 1811,
+    "total_cves": 1824,
+    "total_cves_scored": 1824,
     "organizationName": "IBM Corporation",
     "scope": "All IBM branded products (IBM will confirm support status and notify researcher).",
     "advisories": [
@@ -35,24 +35,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 4,
-  "active_cna_count": 394,
+  "active_cna_count": 395,
   "percentile": 99.2,
   "cna_scoring": [
     {
-      "total_cves": 1811,
-      "total_cves_scored": 1811,
-      "recent_cves_count": 1811,
-      "overall_average_score": 99.45,
+      "total_cves": 1824,
+      "total_cves_scored": 1824,
+      "recent_cves_count": 1824,
+      "overall_average_score": 99.43,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.81,
-      "average_software_identification": 9.78,
+      "average_software_identification": 9.76,
       "average_severity_context": 14.87,
       "average_patchinfo": 9.99,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 98.73,
-      "percent_software_identification": 97.79,
+      "percent_root_cause_analysis": 98.74,
+      "percent_software_identification": 97.59,
       "percent_severity_and_impact": 99.12,
-      "percent_patchinfo": 99.94,
+      "percent_patchinfo": 99.95,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -1360,9 +1360,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-95677",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-19",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-95696",
       "assigningCna": "ibm",
       "datePublished": "2026-10-13",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-95681",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-19",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -2221,6 +2247,19 @@
       "cveId": "CVE-2026-107182",
       "assigningCna": "ibm",
       "datePublished": "2026-12-03",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-107374",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -11942,6 +11981,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-115551",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-19",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-115549",
       "assigningCna": "ibm",
       "datePublished": "2026-12-03",
@@ -13762,6 +13814,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-102575",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-19",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-102008",
       "assigningCna": "ibm",
       "datePublished": "2026-12-17",
@@ -15322,6 +15387,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-105462",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-19",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-105052",
       "assigningCna": "ibm",
       "datePublished": "2026-10-12",
@@ -16570,6 +16648,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-18939",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-18857",
       "assigningCna": "ibm",
       "datePublished": "2026-09-24",
@@ -16891,6 +16982,19 @@
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-18183",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
         "patchinfo": 10
       }
     },
@@ -17376,6 +17480,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-18088",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-18077",
       "assigningCna": "ibm",
       "datePublished": "2026-08-13",
@@ -17398,6 +17515,19 @@
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-18138",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
         "patchinfo": 10
       }
     },
@@ -18026,9 +18156,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-108369",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-108284",
       "assigningCna": "ibm",
       "datePublished": "2026-11-08",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-108370",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -18705,6 +18861,19 @@
       "cveId": "CVE-2026-120039",
       "assigningCna": "ibm",
       "datePublished": "2026-12-03",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-120649",
+      "assigningCna": "ibm",
+      "datePublished": "2026-12-18",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
