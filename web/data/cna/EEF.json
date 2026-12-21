@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "EEF",
-    "total_cves": 443,
-    "total_cves_scored": 443,
+    "total_cves": 450,
+    "total_cves_scored": 450,
     "organizationName": "Erlang Ecosystem Foundation",
     "scope": "Vulnerabilities in active packages hosted on <a href='https://hex.pm/' target='_blank'>Hex.pm</a>, and in active projects hosted under the GitHub organizations <a href='https://github.com/elixir-lang' target='_blank'>@elixir-lang</a>, <a href='https://github.com/erlang' target='_blank'>@erlang</a>, <a href='https://github.com/erlef-cna' target='_blank'>@erlef-cna</a>, <a href='https://github.com/erlef' target='_blank'>@erlef</a>, <a href='https://github.com/gleam-lang' target='_blank'>@gleam-lang</a>, <a href='https://github.com/hexpm' target='_blank'>@hexpm</a>, <a href='https://github.com/nerves-hub'>@nerves-hub</a>, <a href='https://github.com/nerves-project'>@nerves-project</a>, and <a href='https://github.com/OpenRiak'>@OpenRiak</a> unless covered by the scope of another CNA.",
     "advisories": [
@@ -39,20 +39,20 @@
   "percentile": 99.5,
   "cna_scoring": [
     {
-      "total_cves": 443,
-      "total_cves_scored": 443,
-      "recent_cves_count": 443,
-      "overall_average_score": 99.63,
+      "total_cves": 450,
+      "total_cves_scored": 450,
+      "recent_cves_count": 450,
+      "overall_average_score": 99.61,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.9,
       "average_software_identification": 10.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 9.73,
+      "average_patchinfo": 9.71,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.32,
+      "percent_root_cause_analysis": 99.33,
       "percent_software_identification": 100.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 97.29,
+      "percent_patchinfo": 97.11,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -219,6 +219,19 @@
       "cveId": "CVE-2026-152186",
       "assigningCna": "EEF",
       "datePublished": "2026-12-16",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-152221",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -788,6 +801,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-123636",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-123639",
       "assigningCna": "EEF",
       "datePublished": "2026-12-09",
@@ -830,6 +856,19 @@
       "cveId": "CVE-2026-125415",
       "assigningCna": "EEF",
       "datePublished": "2026-12-09",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-125713",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1438,9 +1477,35 @@
       }
     },
     {
+      "cveId": "CVE-2026-49758",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-112880",
       "assigningCna": "EEF",
       "datePublished": "2026-10-26",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-127291",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -3310,6 +3375,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-77861",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-77950",
       "assigningCna": "EEF",
       "datePublished": "2026-09-01",
@@ -3833,6 +3911,19 @@
       "cveId": "CVE-2026-144442",
       "assigningCna": "EEF",
       "datePublished": "2026-12-09",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-144197",
+      "assigningCna": "EEF",
+      "datePublished": "2026-12-21",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
