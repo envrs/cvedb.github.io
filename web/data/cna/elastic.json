@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "elastic",
-    "total_cves": 213,
-    "total_cves_scored": 213,
+    "total_cves": 216,
+    "total_cves_scored": 216,
     "organizationName": "Elastic",
     "scope": "Elasticsearch, Kibana, Beats, Logstash, X-Pack, and Elastic Cloud Enterprise products only.",
     "advisories": [
@@ -34,13 +34,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 98,
-  "active_cna_count": 396,
-  "percentile": 75.5,
+  "active_cna_count": 395,
+  "percentile": 75.4,
   "cna_scoring": [
     {
-      "total_cves": 213,
-      "total_cves_scored": 213,
-      "recent_cves_count": 213,
+      "total_cves": 216,
+      "total_cves_scored": 216,
+      "recent_cves_count": 216,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -790,6 +790,45 @@
       "cveId": "CVE-2026-49092",
       "assigningCna": "elastic",
       "datePublished": "2026-07-21",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-156665",
+      "assigningCna": "elastic",
+      "datePublished": "2026-12-22",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-156666",
+      "assigningCna": "elastic",
+      "datePublished": "2026-12-22",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-156609",
+      "assigningCna": "elastic",
+      "datePublished": "2026-12-22",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

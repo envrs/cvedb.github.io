@@ -4,14 +4,19 @@
     "total_cves": 40,
     "total_cves_scored": 40,
     "organizationName": "Postiz",
-    "scope": "Postiz products and projects only including: the core repository for postiz-app (github.com/gitroomhq/postiz-app); all gitroomhq repositories that are official components, tooling, or integrations of Postiz; official Postiz container images published under gitroomhq on GHCR; official Postiz CLI tools and NPM packages (NPM org: @postiz); Postiz-Cloud related infrastructure and services. (API, Frontend, Configurations etc.); and plugins for Postiz maintained within the gitroomhq organization.",
+    "scope": "All official products, projects, and services developed, maintained, or provided by Postiz, such as Postiz Cloud, the Postiz open-source application and its plugins and integrations on GitHub, and official releases distributed through platforms such as npm and GitHub Container Registry.",
     "advisories": [
       {
         "label": "Advisories",
         "url": "https://postiz.gadvisory.org/advisories"
       }
     ],
-    "email": [],
+    "email": [
+      {
+        "label": "Email",
+        "emailAddr": "contact@gplatform.org"
+      }
+    ],
     "officialCnaID": "CNA-2026-0055",
     "cnaTypes": [
       "Vendor",
@@ -30,9 +35,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 11,
-  "active_cna_count": 396,
-  "percentile": 97.5,
+  "rank": 12,
+  "active_cna_count": 395,
+  "percentile": 97.2,
   "cna_scoring": [
     {
       "total_cves": 40,
