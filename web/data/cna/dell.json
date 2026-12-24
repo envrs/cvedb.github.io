@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "dell",
-    "total_cves": 850,
-    "total_cves_scored": 850,
+    "total_cves": 854,
+    "total_cves_scored": 854,
     "organizationName": "Dell",
     "scope": "Dell, Dell EMC, and VCE issues only.",
     "advisories": [
@@ -33,22 +33,22 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 99,
+  "rank": 303,
   "active_cna_count": 394,
-  "percentile": 75.1,
+  "percentile": 23.4,
   "cna_scoring": [
     {
-      "total_cves": 850,
-      "total_cves_scored": 850,
-      "recent_cves_count": 850,
-      "overall_average_score": 80.0,
+      "total_cves": 854,
+      "total_cves_scored": 854,
+      "recent_cves_count": 854,
+      "overall_average_score": 79.98,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 15.0,
+      "average_root_cause_analysis": 14.98,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 100.0,
+      "percent_root_cause_analysis": 99.88,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 0.0,
@@ -8132,6 +8132,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-133808",
+      "assigningCna": "dell",
+      "datePublished": "2026-12-24",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-86361",
       "assigningCna": "dell",
       "datePublished": "2026-10-06",
@@ -9058,6 +9071,45 @@
       "cveId": "CVE-2026-73596",
       "assigningCna": "dell",
       "datePublished": "2026-09-29",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-154063",
+      "assigningCna": "dell",
+      "datePublished": "2026-12-24",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-154062",
+      "assigningCna": "dell",
+      "datePublished": "2026-12-24",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-154061",
+      "assigningCna": "dell",
+      "datePublished": "2026-12-24",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

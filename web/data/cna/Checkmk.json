@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "Checkmk",
-    "total_cves": 42,
-    "total_cves_scored": 42,
+    "total_cves": 43,
+    "total_cves_scored": 43,
     "organizationName": "Checkmk GmbH",
     "scope": "All products of Checkmk GmbH including Checkmk and Checkmk Appliance, Nagvis, Robotmk, and packages published on <a href='https://exchange.checkmk.com/' target='_blank'>exchange.checkmk.com</a>.",
     "advisories": [
@@ -40,9 +40,9 @@
   "percentile": 75.1,
   "cna_scoring": [
     {
-      "total_cves": 42,
-      "total_cves_scored": 42,
-      "recent_cves_count": 42,
+      "total_cves": 43,
+      "total_cves_scored": 43,
+      "recent_cves_count": 43,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -311,6 +311,19 @@
       "cveId": "CVE-2026-124847",
       "assigningCna": "Checkmk",
       "datePublished": "2026-12-14",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-139945",
+      "assigningCna": "Checkmk",
+      "datePublished": "2026-12-24",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
