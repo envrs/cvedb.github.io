@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "mitre",
-    "total_cves": 1874,
-    "total_cves_scored": 1874,
+    "total_cves": 1886,
+    "total_cves_scored": 1886,
     "organizationName": "MITRE Corporation",
     "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
     "advisories": [
@@ -28,25 +28,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 385,
-  "active_cna_count": 394,
+  "rank": 384,
+  "active_cna_count": 393,
   "percentile": 2.5,
   "cna_scoring": [
     {
-      "total_cves": 1874,
-      "total_cves_scored": 1874,
-      "recent_cves_count": 1874,
-      "overall_average_score": 60.29,
+      "total_cves": 1886,
+      "total_cves_scored": 1886,
+      "recent_cves_count": 1886,
+      "overall_average_score": 60.43,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 4.72,
+      "average_root_cause_analysis": 4.79,
       "average_software_identification": 0.0,
-      "average_severity_context": 5.16,
+      "average_severity_context": 5.23,
       "average_patchinfo": 0.41,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 31.48,
+      "percent_root_cause_analysis": 31.92,
       "percent_software_identification": 0.0,
-      "percent_severity_and_impact": 34.42,
-      "percent_patchinfo": 4.06,
+      "percent_severity_and_impact": 34.84,
+      "percent_patchinfo": 4.14,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -4035,6 +4035,19 @@
       "cveId": "CVE-2026-138408",
       "assigningCna": "mitre",
       "datePublished": "2026-11-29",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-160039",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -13028,6 +13041,97 @@
       }
     },
     {
+      "cveId": "CVE-2026-132817",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132820",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132813",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132821",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132811",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132816",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132819",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-132810",
       "assigningCna": "mitre",
       "datePublished": "2026-12-04",
@@ -13044,6 +13148,45 @@
       "cveId": "CVE-2026-132224",
       "assigningCna": "mitre",
       "datePublished": "2026-11-18",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132818",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132815",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132812",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -21098,6 +21241,19 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-144715",
+      "assigningCna": "mitre",
+      "datePublished": "2026-12-25",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
