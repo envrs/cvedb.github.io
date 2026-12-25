@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "Hitachi",
-    "total_cves": 216,
-    "total_cves_scored": 216,
+    "total_cves": 217,
+    "total_cves_scored": 217,
     "organizationName": "Hitachi, Ltd.",
     "scope": "Hitachi products excluding Hitachi Energy and Hitachi Vantara products.",
     "advisories": [
@@ -33,14 +33,14 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 99,
-  "active_cna_count": 393,
-  "percentile": 75.1,
+  "rank": 98,
+  "active_cna_count": 394,
+  "percentile": 75.4,
   "cna_scoring": [
     {
-      "total_cves": 216,
-      "total_cves_scored": 216,
-      "recent_cves_count": 216,
+      "total_cves": 217,
+      "total_cves_scored": 217,
+      "recent_cves_count": 217,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -1167,6 +1167,19 @@
       "cveId": "CVE-2026-76932",
       "assigningCna": "Hitachi",
       "datePublished": "2026-10-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-84726",
+      "assigningCna": "Hitachi",
+      "datePublished": "2026-12-25",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
