@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "AMD",
-    "total_cves": 64,
-    "total_cves_scored": 64,
+    "total_cves": 66,
+    "total_cves_scored": 66,
     "organizationName": "Advanced Micro Devices Inc.",
     "scope": "AMD branded products and technologies only. AMD does not evaluate, remediate, or issue CVE IDs for vulnerabilities that only affect End-of-Life/End-of-Support products and technologies.",
     "advisories": [
@@ -33,22 +33,22 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 319,
-  "active_cna_count": 394,
-  "percentile": 19.3,
+  "rank": 320,
+  "active_cna_count": 395,
+  "percentile": 19.2,
   "cna_scoring": [
     {
-      "total_cves": 64,
-      "total_cves_scored": 64,
-      "recent_cves_count": 64,
-      "overall_average_score": 79.06,
+      "total_cves": 66,
+      "total_cves_scored": 66,
+      "recent_cves_count": 66,
+      "overall_average_score": 79.09,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 14.06,
+      "average_root_cause_analysis": 14.09,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 93.75,
+      "percent_root_cause_analysis": 93.94,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 0.0,
@@ -205,6 +205,19 @@
       "cveId": "CVE-2025-8087",
       "assigningCna": "AMD",
       "datePublished": "2026-08-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2025-62622",
+      "assigningCna": "AMD",
+      "datePublished": "2026-12-31",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -751,6 +764,19 @@
       "cveId": "CVE-2026-0436",
       "assigningCna": "AMD",
       "datePublished": "2026-11-12",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-0479",
+      "assigningCna": "AMD",
+      "datePublished": "2026-12-31",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
