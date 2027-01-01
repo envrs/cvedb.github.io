@@ -1,9 +1,9 @@
 {
   "year": 2027,
-  "total_cves": 0,
+  "total_cves": 116,
   "date_data": {
     "monthly_distribution": {
-      "1": 0,
+      "1": 116,
       "2": 0,
       "3": 0,
       "4": 0,
@@ -17,36 +17,205 @@
       "12": 0
     },
     "daily_analysis": {
-      "total_days": 0,
-      "avg_per_day": 0,
+      "total_days": 1,
+      "avg_per_day": 116.0,
       "highest_day": {
-        "date": "",
-        "count": 0
+        "date": "2027-01-01",
+        "count": 116
       },
       "lowest_day": {
-        "date": "",
-        "count": 0
+        "date": "2027-01-01",
+        "count": 116
       },
       "daily_counts": {
-        "2027-01-01": 0
+        "2027-01-01": 116
       }
     }
   },
-  "cvss": {},
+  "cvss": {
+    "v3.1": {
+      "total": 57,
+      "severity_distribution": {
+        "MEDIUM": 24,
+        "HIGH": 29,
+        "LOW": 3,
+        "CRITICAL": 1
+      },
+      "score_distribution": {
+        "6.5": 7,
+        "7.5": 6,
+        "8.1": 5,
+        "8.8": 4,
+        "5.9": 1,
+        "5.3": 6,
+        "6.4": 1,
+        "7.1": 9,
+        "3.1": 2,
+        "3.5": 1,
+        "4.3": 4,
+        "8.6": 1,
+        "9.8": 1,
+        "7.4": 1,
+        "5.4": 3,
+        "6.8": 1,
+        "4.6": 1,
+        "7.7": 1,
+        "8.0": 1,
+        "8.5": 1
+      }
+    },
+    "v4.0": {
+      "total": 59,
+      "severity_distribution": {
+        "MEDIUM": 44,
+        "HIGH": 10,
+        "CRITICAL": 4,
+        "LOW": 1
+      },
+      "score_distribution": {
+        "5.3": 5,
+        "7.1": 4,
+        "6.9": 8,
+        "8.5": 1,
+        "6.8": 4,
+        "9.3": 4,
+        "8.7": 3,
+        "8.2": 2,
+        "5.1": 2,
+        "5.9": 2,
+        "4.8": 20,
+        "5.6": 1,
+        "6.0": 1,
+        "6.3": 1,
+        "2.3": 1
+      }
+    }
+  },
   "vendors": {
-    "cna_assigners": [],
+    "cna_assigners": [
+      {
+        "name": "vulncheck.com",
+        "count": 58
+      },
+      {
+        "name": "MITRE Corporation",
+        "count": 24
+      },
+      {
+        "name": "patchstack.com",
+        "count": 24
+      },
+      {
+        "name": "4cdc9741-f887-419a-a2fd-acbbd2729276",
+        "count": 9
+      },
+      {
+        "name": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+        "count": 1
+      }
+    ],
     "cpe_vendors": []
   },
   "cwe": {
-    "top_cwes": []
+    "top_cwes": [
+      {
+        "cwe": "CWE-693",
+        "count": 19
+      },
+      {
+        "cwe": "CWE-79",
+        "count": 11
+      },
+      {
+        "cwe": "CWE-862",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-22",
+        "count": 6
+      },
+      {
+        "cwe": "CWE-80",
+        "count": 6
+      },
+      {
+        "cwe": "CWE-770",
+        "count": 5
+      },
+      {
+        "cwe": "CWE-918",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-639",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-352",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-59",
+        "count": 3
+      },
+      {
+        "cwe": "CWE-787",
+        "count": 3
+      },
+      {
+        "cwe": "CWE-863",
+        "count": 3
+      },
+      {
+        "cwe": "CWE-362",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-121",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-307",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-287",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-306",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-74",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-346",
+        "count": 2
+      },
+      {
+        "cwe": "CWE-319",
+        "count": 1
+      }
+    ]
   },
   "metadata": {
-    "vulnerability_status": [],
+    "vulnerability_status": [
+      {
+        "status": "Received",
+        "count": 87
+      },
+      {
+        "status": "Deferred",
+        "count": 29
+      }
+    ],
     "cve_tags": [],
     "reference_tags": []
   },
   "processing_stats": {
-    "processed_at": "2027-01-01T04:45:17.730168",
+    "processed_at": "2027-01-01T14:22:55.298060",
     "data_source": "data/cache/nvd.jsonl"
   }
 }
