@@ -1,9 +1,9 @@
 {
   "year": 2027,
-  "total_cves": 116,
+  "total_cves": 248,
   "date_data": {
     "monthly_distribution": {
-      "1": 116,
+      "1": 248,
       "2": 0,
       "3": 0,
       "4": 0,
@@ -18,76 +18,89 @@
     },
     "daily_analysis": {
       "total_days": 1,
-      "avg_per_day": 116.0,
+      "avg_per_day": 248.0,
       "highest_day": {
         "date": "2027-01-01",
-        "count": 116
+        "count": 248
       },
       "lowest_day": {
         "date": "2027-01-01",
-        "count": 116
+        "count": 248
       },
       "daily_counts": {
-        "2027-01-01": 116
+        "2027-01-01": 248
       }
     }
   },
   "cvss": {
     "v3.1": {
-      "total": 57,
+      "total": 63,
       "severity_distribution": {
-        "MEDIUM": 24,
-        "HIGH": 29,
+        "MEDIUM": 26,
+        "HIGH": 31,
         "LOW": 3,
-        "CRITICAL": 1
+        "CRITICAL": 3
       },
       "score_distribution": {
-        "6.5": 7,
-        "7.5": 6,
+        "6.5": 8,
+        "7.5": 7,
         "8.1": 5,
         "8.8": 4,
         "5.9": 1,
         "5.3": 6,
-        "6.4": 1,
-        "7.1": 9,
+        "6.4": 2,
+        "7.1": 10,
         "3.1": 2,
         "3.5": 1,
         "4.3": 4,
         "8.6": 1,
-        "9.8": 1,
+        "9.8": 2,
         "7.4": 1,
         "5.4": 3,
         "6.8": 1,
         "4.6": 1,
         "7.7": 1,
         "8.0": 1,
-        "8.5": 1
+        "8.5": 1,
+        "9.9": 1
       }
     },
     "v4.0": {
-      "total": 59,
+      "total": 185,
       "severity_distribution": {
-        "MEDIUM": 44,
-        "HIGH": 10,
-        "CRITICAL": 4,
-        "LOW": 1
+        "MEDIUM": 100,
+        "HIGH": 62,
+        "CRITICAL": 15,
+        "LOW": 8
       },
       "score_distribution": {
-        "5.3": 5,
-        "7.1": 4,
-        "6.9": 8,
-        "8.5": 1,
+        "5.3": 26,
+        "7.1": 10,
+        "6.9": 21,
+        "8.5": 10,
         "6.8": 4,
-        "9.3": 4,
-        "8.7": 3,
-        "8.2": 2,
-        "5.1": 2,
-        "5.9": 2,
-        "4.8": 20,
+        "9.3": 11,
+        "8.7": 21,
+        "8.2": 5,
+        "5.1": 11,
+        "5.9": 3,
+        "4.8": 23,
         "5.6": 1,
-        "6.0": 1,
-        "6.3": 1,
-        "2.3": 1
+        "6.0": 5,
+        "6.3": 3,
+        "2.3": 1,
+        "7.6": 2,
+        "7.0": 2,
+        "8.6": 4,
+        "9.1": 2,
+        "7.7": 3,
+        "7.2": 2,
+        "2.1": 6,
+        "8.8": 2,
+        "8.3": 1,
+        "9.2": 2,
+        "5.5": 3,
+        "0.9": 1
       }
     }
   },
@@ -95,22 +108,42 @@
     "cna_assigners": [
       {
         "name": "vulncheck.com",
-        "count": 58
-      },
-      {
-        "name": "MITRE Corporation",
-        "count": 24
+        "count": 163
       },
       {
         "name": "patchstack.com",
-        "count": 24
+        "count": 28
+      },
+      {
+        "name": "MITRE Corporation",
+        "count": 25
+      },
+      {
+        "name": "vuldb.com",
+        "count": 14
       },
       {
         "name": "4cdc9741-f887-419a-a2fd-acbbd2729276",
         "count": 9
       },
       {
+        "name": "cert-in.org.in",
+        "count": 3
+      },
+      {
+        "name": "7004884b-51e2-48e8-b4a2-5ca29e80453e",
+        "count": 2
+      },
+      {
+        "name": "wordfence.com",
+        "count": 2
+      },
+      {
         "name": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+        "count": 1
+      },
+      {
+        "name": "joomla.org",
         "count": 1
       }
     ],
@@ -119,19 +152,47 @@
   "cwe": {
     "top_cwes": [
       {
-        "cwe": "CWE-693",
-        "count": 19
+        "cwe": "CWE-79",
+        "count": 22
       },
       {
-        "cwe": "CWE-79",
+        "cwe": "CWE-22",
+        "count": 20
+      },
+      {
+        "cwe": "CWE-693",
+        "count": 20
+      },
+      {
+        "cwe": "CWE-639",
+        "count": 17
+      },
+      {
+        "cwe": "CWE-918",
+        "count": 13
+      },
+      {
+        "cwe": "CWE-306",
         "count": 11
       },
       {
         "cwe": "CWE-862",
+        "count": 10
+      },
+      {
+        "cwe": "CWE-770",
         "count": 7
       },
       {
-        "cwe": "CWE-22",
+        "cwe": "CWE-863",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-502",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-74",
         "count": 6
       },
       {
@@ -139,64 +200,36 @@
         "count": 6
       },
       {
-        "cwe": "CWE-770",
+        "cwe": "CWE-307",
         "count": 5
       },
       {
-        "cwe": "CWE-918",
+        "cwe": "CWE-89",
+        "count": 5
+      },
+      {
+        "cwe": "CWE-59",
         "count": 4
       },
       {
-        "cwe": "CWE-639",
+        "cwe": "CWE-125",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-121",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-787",
+        "count": 4
+      },
+      {
+        "cwe": "CWE-88",
         "count": 4
       },
       {
         "cwe": "CWE-352",
         "count": 4
-      },
-      {
-        "cwe": "CWE-59",
-        "count": 3
-      },
-      {
-        "cwe": "CWE-787",
-        "count": 3
-      },
-      {
-        "cwe": "CWE-863",
-        "count": 3
-      },
-      {
-        "cwe": "CWE-362",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-121",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-307",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-287",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-306",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-74",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-346",
-        "count": 2
-      },
-      {
-        "cwe": "CWE-319",
-        "count": 1
       }
     ]
   },
@@ -204,18 +237,22 @@
     "vulnerability_status": [
       {
         "status": "Received",
-        "count": 87
+        "count": 176
       },
       {
         "status": "Deferred",
-        "count": 29
+        "count": 68
+      },
+      {
+        "status": "Awaiting Analysis",
+        "count": 4
       }
     ],
     "cve_tags": [],
     "reference_tags": []
   },
   "processing_stats": {
-    "processed_at": "2027-01-01T14:22:55.298060",
+    "processed_at": "2027-01-01T23:17:54.888238",
     "data_source": "data/cache/nvd.jsonl"
   }
 }
