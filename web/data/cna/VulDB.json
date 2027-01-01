@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "VulDB",
-    "total_cves": 5015,
-    "total_cves_scored": 5015,
+    "total_cves": 5019,
+    "total_cves_scored": 5019,
     "organizationName": "VulDB",
     "scope": "Vulnerabilities in VulDB products and vulnerabilities discovered by, or reported to, the VulDB vulnerability database that are not in another CNA’s scope.",
     "advisories": [
@@ -34,13 +34,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 9,
-  "active_cna_count": 393,
+  "active_cna_count": 394,
   "percentile": 98.0,
   "cna_scoring": [
     {
-      "total_cves": 5015,
-      "total_cves_scored": 5015,
-      "recent_cves_count": 5015,
+      "total_cves": 5019,
+      "total_cves_scored": 5019,
+      "recent_cves_count": 5019,
       "overall_average_score": 92.66,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.94,
@@ -51,7 +51,7 @@
       "percent_root_cause_analysis": 99.62,
       "percent_software_identification": 100.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 27.18,
+      "percent_patchinfo": 27.2,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -8408,6 +8408,58 @@
       "cveId": "CVE-2026-123791",
       "assigningCna": "VulDB",
       "datePublished": "2026-11-06",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-163792",
+      "assigningCna": "VulDB",
+      "datePublished": "2027-01-01",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-163791",
+      "assigningCna": "VulDB",
+      "datePublished": "2027-01-01",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-163794",
+      "assigningCna": "VulDB",
+      "datePublished": "2027-01-01",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-163793",
+      "assigningCna": "VulDB",
+      "datePublished": "2027-01-01",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
