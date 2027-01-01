@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T04:25:34.373545",
+  "generated_at": "2027-01-01T04:48:58.085132",
   "total_unique_cpes": 375540,
-  "total_cpe_entries": 2719335,
-  "total_cves_with_cpes": 331639,
-  "total_unique_vendors": 36609,
-  "total_unique_products": 115080,
+  "total_cpe_entries": 2719474,
+  "total_cves_with_cpes": 331674,
+  "total_unique_vendors": 36610,
+  "total_unique_products": 115078,
   "top_cpes": [
     {
       "cpe": "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*",
@@ -22,9 +22,16 @@
     },
     {
       "cpe": "cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:*",
-      "count": 6632,
+      "count": 6652,
       "vendor": "apple",
       "product": "macos",
+      "type": "Operating System"
+    },
+    {
+      "cpe": "cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*",
+      "count": 5116,
+      "vendor": "apple",
+      "product": "iphone_os",
       "type": "Operating System"
     },
     {
@@ -32,13 +39,6 @@
       "count": 5112,
       "vendor": "microsoft",
       "product": "windows_server_2012",
-      "type": "Operating System"
-    },
-    {
-      "cpe": "cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*",
-      "count": 5095,
-      "vendor": "apple",
-      "product": "iphone_os",
       "type": "Operating System"
     },
     {
@@ -210,17 +210,17 @@
       "type": "Application"
     },
     {
+      "cpe": "cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*",
+      "count": 3201,
+      "vendor": "apple",
+      "product": "ipados",
+      "type": "Operating System"
+    },
+    {
       "cpe": "cpe:2.3:o:microsoft:windows_server_2025:*:*:*:*:*:*:x64:*",
       "count": 3196,
       "vendor": "microsoft",
       "product": "windows_server_2025",
-      "type": "Operating System"
-    },
-    {
-      "cpe": "cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*",
-      "count": 3174,
-      "vendor": "apple",
-      "product": "ipados",
       "type": "Operating System"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "cpe": "cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*",
-      "count": 2307,
+      "count": 2316,
       "vendor": "apple",
       "product": "tvos",
       "type": "Operating System"
@@ -344,7 +344,7 @@
     },
     {
       "cpe": "cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*",
-      "count": 2041,
+      "count": 2050,
       "vendor": "apple",
       "product": "watchos",
       "type": "Operating System"
@@ -380,7 +380,7 @@
     },
     {
       "vendor": "apple",
-      "count": 97908
+      "count": 98035
     },
     {
       "vendor": "mozilla",
@@ -486,7 +486,7 @@
     },
     {
       "product": "safari",
-      "count": 19413
+      "count": 19424
     },
     {
       "product": "windows_10",
@@ -524,12 +524,12 @@
   "cpe_type_distribution": [
     {
       "type": "Application",
-      "count": 1388181,
+      "count": 1388204,
       "percentage": 51.0
     },
     {
       "type": "Operating System",
-      "count": 1276053,
+      "count": 1276169,
       "percentage": 46.9
     },
     {
