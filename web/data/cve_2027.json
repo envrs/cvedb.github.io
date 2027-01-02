@@ -1,9 +1,9 @@
 {
   "year": 2027,
-  "total_cves": 248,
+  "total_cves": 289,
   "date_data": {
     "monthly_distribution": {
-      "1": 248,
+      "1": 289,
       "2": 0,
       "3": 0,
       "4": 0,
@@ -17,61 +17,69 @@
       "12": 0
     },
     "daily_analysis": {
-      "total_days": 1,
-      "avg_per_day": 248.0,
+      "total_days": 2,
+      "avg_per_day": 144.5,
       "highest_day": {
         "date": "2027-01-01",
-        "count": 248
+        "count": 252
       },
       "lowest_day": {
-        "date": "2027-01-01",
-        "count": 248
+        "date": "2027-01-02",
+        "count": 37
       },
       "daily_counts": {
-        "2027-01-01": 248
+        "2027-01-01": 252,
+        "2027-01-02": 37
       }
     }
   },
   "cvss": {
     "v3.1": {
-      "total": 63,
+      "total": 100,
       "severity_distribution": {
-        "MEDIUM": 26,
-        "HIGH": 31,
-        "LOW": 3,
+        "MEDIUM": 47,
+        "HIGH": 37,
+        "LOW": 13,
         "CRITICAL": 3
       },
       "score_distribution": {
-        "6.5": 8,
-        "7.5": 7,
+        "6.5": 10,
+        "7.5": 9,
         "8.1": 5,
         "8.8": 4,
-        "5.9": 1,
-        "5.3": 6,
-        "6.4": 2,
+        "5.9": 7,
+        "5.3": 10,
+        "6.4": 3,
         "7.1": 10,
-        "3.1": 2,
+        "3.1": 8,
         "3.5": 1,
         "4.3": 4,
-        "8.6": 1,
+        "8.6": 2,
         "9.8": 2,
         "7.4": 1,
         "5.4": 3,
         "6.8": 1,
         "4.6": 1,
-        "7.7": 1,
+        "7.7": 2,
         "8.0": 1,
         "8.5": 1,
-        "9.9": 1
+        "9.9": 1,
+        "6.3": 1,
+        "7.0": 2,
+        "4.8": 5,
+        "3.7": 2,
+        "5.6": 1,
+        "2.6": 2,
+        "6.1": 1
       }
     },
     "v4.0": {
-      "total": 185,
+      "total": 188,
       "severity_distribution": {
-        "MEDIUM": 100,
+        "MEDIUM": 102,
         "HIGH": 62,
         "CRITICAL": 15,
-        "LOW": 8
+        "LOW": 9
       },
       "score_distribution": {
         "5.3": 26,
@@ -99,8 +107,18 @@
         "8.8": 2,
         "8.3": 1,
         "9.2": 2,
-        "5.5": 3,
-        "0.9": 1
+        "5.5": 5,
+        "0.9": 1,
+        "2.9": 1
+      }
+    },
+    "unknown": {
+      "total": 1,
+      "severity_distribution": {
+        "UNKNOWN": 1
+      },
+      "score_distribution": {
+        "0.0": 1
       }
     }
   },
@@ -111,16 +129,16 @@
         "count": 163
       },
       {
+        "name": "MITRE Corporation",
+        "count": 63
+      },
+      {
         "name": "patchstack.com",
         "count": 28
       },
       {
-        "name": "MITRE Corporation",
-        "count": 25
-      },
-      {
         "name": "vuldb.com",
-        "count": 14
+        "count": 17
       },
       {
         "name": "4cdc9741-f887-419a-a2fd-acbbd2729276",
@@ -172,6 +190,10 @@
         "count": 13
       },
       {
+        "cwe": "CWE-125",
+        "count": 11
+      },
+      {
         "cwe": "CWE-306",
         "count": 11
       },
@@ -181,6 +203,10 @@
       },
       {
         "cwe": "CWE-770",
+        "count": 8
+      },
+      {
+        "cwe": "CWE-74",
         "count": 7
       },
       {
@@ -192,7 +218,11 @@
         "count": 7
       },
       {
-        "cwe": "CWE-74",
+        "cwe": "CWE-121",
+        "count": 6
+      },
+      {
+        "cwe": "CWE-787",
         "count": 6
       },
       {
@@ -200,11 +230,15 @@
         "count": 6
       },
       {
+        "cwe": "CWE-89",
+        "count": 6
+      },
+      {
         "cwe": "CWE-307",
         "count": 5
       },
       {
-        "cwe": "CWE-89",
+        "cwe": "CWE-130",
         "count": 5
       },
       {
@@ -212,23 +246,7 @@
         "count": 4
       },
       {
-        "cwe": "CWE-125",
-        "count": 4
-      },
-      {
-        "cwe": "CWE-121",
-        "count": 4
-      },
-      {
-        "cwe": "CWE-787",
-        "count": 4
-      },
-      {
         "cwe": "CWE-88",
-        "count": 4
-      },
-      {
-        "cwe": "CWE-352",
         "count": 4
       }
     ]
@@ -237,22 +255,22 @@
     "vulnerability_status": [
       {
         "status": "Received",
-        "count": 176
+        "count": 181
       },
       {
         "status": "Deferred",
-        "count": 68
+        "count": 71
       },
       {
         "status": "Awaiting Analysis",
-        "count": 4
+        "count": 37
       }
     ],
     "cve_tags": [],
     "reference_tags": []
   },
   "processing_stats": {
-    "processed_at": "2027-01-01T23:17:54.888238",
+    "processed_at": "2027-01-02T04:18:01.297657",
     "data_source": "data/cache/nvd.jsonl"
   }
 }
