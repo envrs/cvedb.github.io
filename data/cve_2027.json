@@ -1,0 +1,286 @@
+{
+  "year": 2027,
+  "total_cves": 356,
+  "date_data": {
+    "monthly_distribution": {
+      "1": 356,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "daily_analysis": {
+      "total_days": 2,
+      "avg_per_day": 178.0,
+      "highest_day": {
+        "date": "2027-01-01",
+        "count": 252
+      },
+      "lowest_day": {
+        "date": "2027-01-02",
+        "count": 104
+      },
+      "daily_counts": {
+        "2027-01-01": 252,
+        "2027-01-02": 104
+      }
+    }
+  },
+  "cvss": {
+    "v3.1": {
+      "total": 120,
+      "severity_distribution": {
+        "MEDIUM": 57,
+        "HIGH": 47,
+        "LOW": 13,
+        "CRITICAL": 3
+      },
+      "score_distribution": {
+        "6.5": 14,
+        "7.5": 13,
+        "8.1": 5,
+        "8.8": 5,
+        "5.9": 7,
+        "5.3": 12,
+        "6.4": 3,
+        "7.1": 15,
+        "3.1": 8,
+        "3.5": 1,
+        "4.3": 6,
+        "8.6": 2,
+        "9.8": 2,
+        "7.4": 1,
+        "5.4": 3,
+        "6.8": 2,
+        "4.6": 1,
+        "7.7": 2,
+        "8.0": 1,
+        "8.5": 1,
+        "9.9": 1,
+        "6.3": 1,
+        "7.0": 2,
+        "4.8": 6,
+        "3.7": 2,
+        "5.6": 1,
+        "2.6": 2,
+        "6.1": 1
+      }
+    },
+    "v4.0": {
+      "total": 235,
+      "severity_distribution": {
+        "MEDIUM": 123,
+        "HIGH": 78,
+        "CRITICAL": 15,
+        "LOW": 19
+      },
+      "score_distribution": {
+        "5.3": 31,
+        "7.1": 16,
+        "6.9": 25,
+        "8.5": 11,
+        "6.8": 4,
+        "9.3": 11,
+        "8.7": 21,
+        "8.2": 6,
+        "5.1": 14,
+        "5.9": 3,
+        "4.8": 23,
+        "5.6": 1,
+        "6.0": 6,
+        "6.3": 5,
+        "2.3": 3,
+        "7.6": 4,
+        "7.0": 2,
+        "8.6": 8,
+        "9.1": 2,
+        "7.7": 4,
+        "7.2": 2,
+        "2.1": 13,
+        "8.8": 2,
+        "8.3": 2,
+        "9.2": 2,
+        "5.5": 9,
+        "0.9": 1,
+        "2.9": 1,
+        "4.6": 2,
+        "2.0": 1
+      }
+    },
+    "unknown": {
+      "total": 1,
+      "severity_distribution": {
+        "UNKNOWN": 1
+      },
+      "score_distribution": {
+        "0.0": 1
+      }
+    }
+  },
+  "vendors": {
+    "cna_assigners": [
+      {
+        "name": "vulncheck.com",
+        "count": 185
+      },
+      {
+        "name": "MITRE Corporation",
+        "count": 68
+      },
+      {
+        "name": "patchstack.com",
+        "count": 45
+      },
+      {
+        "name": "vuldb.com",
+        "count": 33
+      },
+      {
+        "name": "4cdc9741-f887-419a-a2fd-acbbd2729276",
+        "count": 9
+      },
+      {
+        "name": "91579145-5d7b-4cc5-b925-a0262ff19630",
+        "count": 6
+      },
+      {
+        "name": "cert-in.org.in",
+        "count": 3
+      },
+      {
+        "name": "7004884b-51e2-48e8-b4a2-5ca29e80453e",
+        "count": 2
+      },
+      {
+        "name": "wordfence.com",
+        "count": 2
+      },
+      {
+        "name": "a6d3dc9e-0591-4a13-bce7-0f5b31ff6158",
+        "count": 1
+      },
+      {
+        "name": "joomla.org",
+        "count": 1
+      },
+      {
+        "name": "wpscan.com",
+        "count": 1
+      }
+    ],
+    "cpe_vendors": []
+  },
+  "cwe": {
+    "top_cwes": [
+      {
+        "cwe": "CWE-79",
+        "count": 35
+      },
+      {
+        "cwe": "CWE-22",
+        "count": 22
+      },
+      {
+        "cwe": "CWE-693",
+        "count": 20
+      },
+      {
+        "cwe": "CWE-639",
+        "count": 17
+      },
+      {
+        "cwe": "CWE-862",
+        "count": 16
+      },
+      {
+        "cwe": "CWE-918",
+        "count": 14
+      },
+      {
+        "cwe": "CWE-770",
+        "count": 12
+      },
+      {
+        "cwe": "CWE-125",
+        "count": 12
+      },
+      {
+        "cwe": "CWE-306",
+        "count": 12
+      },
+      {
+        "cwe": "CWE-863",
+        "count": 10
+      },
+      {
+        "cwe": "CWE-502",
+        "count": 10
+      },
+      {
+        "cwe": "CWE-80",
+        "count": 9
+      },
+      {
+        "cwe": "CWE-307",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-787",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-74",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-121",
+        "count": 6
+      },
+      {
+        "cwe": "CWE-89",
+        "count": 6
+      },
+      {
+        "cwe": "CWE-352",
+        "count": 5
+      },
+      {
+        "cwe": "CWE-20",
+        "count": 5
+      },
+      {
+        "cwe": "CWE-119",
+        "count": 5
+      }
+    ]
+  },
+  "metadata": {
+    "vulnerability_status": [
+      {
+        "status": "Received",
+        "count": 207
+      },
+      {
+        "status": "Deferred",
+        "count": 112
+      },
+      {
+        "status": "Awaiting Analysis",
+        "count": 37
+      }
+    ],
+    "cve_tags": [],
+    "reference_tags": []
+  },
+  "processing_stats": {
+    "processed_at": "2027-01-02T13:03:24.627121",
+    "data_source": "data/cache/nvd.jsonl"
+  }
+}
