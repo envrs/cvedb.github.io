@@ -1,9 +1,9 @@
 {
   "year": 2027,
-  "total_cves": 289,
+  "total_cves": 356,
   "date_data": {
     "monthly_distribution": {
-      "1": 289,
+      "1": 356,
       "2": 0,
       "3": 0,
       "4": 0,
@@ -18,47 +18,47 @@
     },
     "daily_analysis": {
       "total_days": 2,
-      "avg_per_day": 144.5,
+      "avg_per_day": 178.0,
       "highest_day": {
         "date": "2027-01-01",
         "count": 252
       },
       "lowest_day": {
         "date": "2027-01-02",
-        "count": 37
+        "count": 104
       },
       "daily_counts": {
         "2027-01-01": 252,
-        "2027-01-02": 37
+        "2027-01-02": 104
       }
     }
   },
   "cvss": {
     "v3.1": {
-      "total": 100,
+      "total": 120,
       "severity_distribution": {
-        "MEDIUM": 47,
-        "HIGH": 37,
+        "MEDIUM": 57,
+        "HIGH": 47,
         "LOW": 13,
         "CRITICAL": 3
       },
       "score_distribution": {
-        "6.5": 10,
-        "7.5": 9,
+        "6.5": 14,
+        "7.5": 13,
         "8.1": 5,
-        "8.8": 4,
+        "8.8": 5,
         "5.9": 7,
-        "5.3": 10,
+        "5.3": 12,
         "6.4": 3,
-        "7.1": 10,
+        "7.1": 15,
         "3.1": 8,
         "3.5": 1,
-        "4.3": 4,
+        "4.3": 6,
         "8.6": 2,
         "9.8": 2,
         "7.4": 1,
         "5.4": 3,
-        "6.8": 1,
+        "6.8": 2,
         "4.6": 1,
         "7.7": 2,
         "8.0": 1,
@@ -66,7 +66,7 @@
         "9.9": 1,
         "6.3": 1,
         "7.0": 2,
-        "4.8": 5,
+        "4.8": 6,
         "3.7": 2,
         "5.6": 1,
         "2.6": 2,
@@ -74,42 +74,44 @@
       }
     },
     "v4.0": {
-      "total": 188,
+      "total": 235,
       "severity_distribution": {
-        "MEDIUM": 102,
-        "HIGH": 62,
+        "MEDIUM": 123,
+        "HIGH": 78,
         "CRITICAL": 15,
-        "LOW": 9
+        "LOW": 19
       },
       "score_distribution": {
-        "5.3": 26,
-        "7.1": 10,
-        "6.9": 21,
-        "8.5": 10,
+        "5.3": 31,
+        "7.1": 16,
+        "6.9": 25,
+        "8.5": 11,
         "6.8": 4,
         "9.3": 11,
         "8.7": 21,
-        "8.2": 5,
-        "5.1": 11,
+        "8.2": 6,
+        "5.1": 14,
         "5.9": 3,
         "4.8": 23,
         "5.6": 1,
-        "6.0": 5,
-        "6.3": 3,
-        "2.3": 1,
-        "7.6": 2,
+        "6.0": 6,
+        "6.3": 5,
+        "2.3": 3,
+        "7.6": 4,
         "7.0": 2,
-        "8.6": 4,
+        "8.6": 8,
         "9.1": 2,
-        "7.7": 3,
+        "7.7": 4,
         "7.2": 2,
-        "2.1": 6,
+        "2.1": 13,
         "8.8": 2,
-        "8.3": 1,
+        "8.3": 2,
         "9.2": 2,
-        "5.5": 5,
+        "5.5": 9,
         "0.9": 1,
-        "2.9": 1
+        "2.9": 1,
+        "4.6": 2,
+        "2.0": 1
       }
     },
     "unknown": {
@@ -126,23 +128,27 @@
     "cna_assigners": [
       {
         "name": "vulncheck.com",
-        "count": 163
+        "count": 185
       },
       {
         "name": "MITRE Corporation",
-        "count": 63
+        "count": 68
       },
       {
         "name": "patchstack.com",
-        "count": 28
+        "count": 45
       },
       {
         "name": "vuldb.com",
-        "count": 17
+        "count": 33
       },
       {
         "name": "4cdc9741-f887-419a-a2fd-acbbd2729276",
         "count": 9
+      },
+      {
+        "name": "91579145-5d7b-4cc5-b925-a0262ff19630",
+        "count": 6
       },
       {
         "name": "cert-in.org.in",
@@ -163,6 +169,10 @@
       {
         "name": "joomla.org",
         "count": 1
+      },
+      {
+        "name": "wpscan.com",
+        "count": 1
       }
     ],
     "cpe_vendors": []
@@ -171,11 +181,11 @@
     "top_cwes": [
       {
         "cwe": "CWE-79",
-        "count": 22
+        "count": 35
       },
       {
         "cwe": "CWE-22",
-        "count": 20
+        "count": 22
       },
       {
         "cwe": "CWE-693",
@@ -186,35 +196,47 @@
         "count": 17
       },
       {
-        "cwe": "CWE-918",
-        "count": 13
-      },
-      {
-        "cwe": "CWE-125",
-        "count": 11
-      },
-      {
-        "cwe": "CWE-306",
-        "count": 11
-      },
-      {
         "cwe": "CWE-862",
-        "count": 10
+        "count": 16
+      },
+      {
+        "cwe": "CWE-918",
+        "count": 14
       },
       {
         "cwe": "CWE-770",
-        "count": 8
+        "count": 12
       },
       {
-        "cwe": "CWE-74",
-        "count": 7
+        "cwe": "CWE-125",
+        "count": 12
+      },
+      {
+        "cwe": "CWE-306",
+        "count": 12
       },
       {
         "cwe": "CWE-863",
-        "count": 7
+        "count": 10
       },
       {
         "cwe": "CWE-502",
+        "count": 10
+      },
+      {
+        "cwe": "CWE-80",
+        "count": 9
+      },
+      {
+        "cwe": "CWE-307",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-787",
+        "count": 7
+      },
+      {
+        "cwe": "CWE-74",
         "count": 7
       },
       {
@@ -222,32 +244,20 @@
         "count": 6
       },
       {
-        "cwe": "CWE-787",
-        "count": 6
-      },
-      {
-        "cwe": "CWE-80",
-        "count": 6
-      },
-      {
         "cwe": "CWE-89",
         "count": 6
       },
       {
-        "cwe": "CWE-307",
+        "cwe": "CWE-352",
         "count": 5
       },
       {
-        "cwe": "CWE-130",
+        "cwe": "CWE-20",
         "count": 5
       },
       {
-        "cwe": "CWE-59",
-        "count": 4
-      },
-      {
-        "cwe": "CWE-88",
-        "count": 4
+        "cwe": "CWE-119",
+        "count": 5
       }
     ]
   },
@@ -255,11 +265,11 @@
     "vulnerability_status": [
       {
         "status": "Received",
-        "count": 181
+        "count": 207
       },
       {
         "status": "Deferred",
-        "count": 71
+        "count": 112
       },
       {
         "status": "Awaiting Analysis",
@@ -270,7 +280,7 @@
     "reference_tags": []
   },
   "processing_stats": {
-    "processed_at": "2027-01-02T04:18:01.297657",
+    "processed_at": "2027-01-02T13:03:24.627121",
     "data_source": "data/cache/nvd.jsonl"
   }
 }
